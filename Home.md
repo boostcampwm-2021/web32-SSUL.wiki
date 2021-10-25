@@ -9,7 +9,7 @@
 <details>
  <summary> 1주차 </summary>
  <ul>
-  <a href="">📌1주차 회의</a>
+  <li><a href="">📌1주차 회의</a></li>
  </ul> 
 </details>
 <details>
