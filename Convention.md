@@ -55,7 +55,21 @@ module.exports = {
 #### 3-3. tsconfig.json
 
 
-### 4. PR 컨벤션
+### 4. Issue & PR 컨벤션
+
+#### Issue
+
+```
+## 기능 설명
+
+## 완료 조건
+
+- [ ] 완료 조건 1
+- [ ] 완료 조건 2
+
+```
+
+#### PR
 ```
 ## 제목
 
@@ -69,17 +83,20 @@ module.exports = {
 
 > 최소 1명 이상의 assign을 받아야만 Merge 가능합니다.
 
-- [ ] Warning Message가 발생하지 않았나요?
-- [ ] Coding Convention을 준수했나요?
-- [ ] Test Code를 작성하였나요?
+- [ ] Warning Message 발생 유/무
+- [ ] Coding Convention 준수 유/무
 
 ## 작업 내용
 
-> 구현 내용 및 작업 했던 내역
+> 구현 및 작업 내역
 
-- [x] (작업 내역 1)
-- [x] (작업 내역 2)
-- [x] (작업 내역 3)
+- [x] (내역 1)
+- [x] (내역 2)
+- [x] (내역 3)
+
+## Preview
+
+> 선택 사항
 
 ## PR 특이 사항
 
