@@ -34,3 +34,4 @@
 - 유스케이스 다이어그램 작성
 - https://www.vivifyscrum.com/insights/4-most-common-product-backlog-mistakes 이거 보고 맥락 잡아오기
 - 기능별 기획서 작성
+- 백로그 작성
