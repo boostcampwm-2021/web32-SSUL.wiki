@@ -1,4 +1,4 @@
-# 개인사(개발 인력 사무소) Ssul 🌼
+# 개인사(개발 인력 사무소) SSUL 🌼
 
 ## 팀원 소개
 
@@ -30,5 +30,5 @@
 </details>
 
 ## 🤝 Rules
-- [Ground rule](https://github.com/boostcampwm-2021/web32-/wiki/Ground-Rule)
-- [Convention](https://github.com/boostcampwm-2021/web32-/wiki/Convention)
+- [Ground rule](https://github.com/boostcampwm-2021/web32-SSUL/wiki/Ground-Rule)
+- [Convention](https://github.com/boostcampwm-2021/web32-SSUL/wiki/Convention)
