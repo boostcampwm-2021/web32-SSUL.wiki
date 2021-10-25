@@ -29,3 +29,8 @@
     - 필요한 라벨 추가 및 색상 지정 
 - [X] 개발 문화 정하기
     - 소그룹 단위로 책임을 부여하는 방식으로 결정 
+
+## 💾 내일 할것?
+- 유스케이스 다이어그램 작성
+- https://www.vivifyscrum.com/insights/4-most-common-product-backlog-mistakes 이거 보고 맥락 잡아오기
+- 기능별 기획서 작성
