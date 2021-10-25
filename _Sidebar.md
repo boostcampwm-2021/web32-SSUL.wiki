@@ -1,2 +1,3 @@
 ### Rules
-[ㅁㄴㅇㄹ](ㄹㅇㄹㅇ)
+- [Ground rule](ㄹㅇㄹㅇ)
+- [Convention]()
