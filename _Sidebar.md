@@ -12,7 +12,7 @@
 <details>
  <summary> 1주차 </summary>
  <ul>
-  <li><a href="https://github.com/boostcampwm-2021/web32-Devsns/wiki/week1">📌 1주차 회의</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web32-Devsns/wiki/week1_day1">📌 1주차 회의</a></li>
  </ul> 
 </details>
 <details>
