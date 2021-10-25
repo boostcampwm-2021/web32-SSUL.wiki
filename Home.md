@@ -1,34 +1,32 @@
-## 📌 주간 회의록
-- [1주차]()
-- [2주차]()
-- [3주차]()
-- [4주차]()
-- [5주차]()
-- [6주차]()
-
 ## 📝 데일리 스크럼 기록
 <details>
  <summary> 1주차 </summary>
+ - [📌1주차 회의]()
  - [2021-10-25](sdf)
 </details>
 <details>
  <summary> 2주차 </summary>
+ - [📌2주차 회의]()
  - [2021-10-25](sdf)
 </details>
 <details>
  <summary> 3주차 </summary>
+ - [📌3주차 회의]()
  - [2021-10-25](sdf)
 </details>
 <details>
  <summary> 4주차 </summary>
+ - [📌4주차 회의]()
  - [2021-10-25](sdf)
 </details>
 <details>
  <summary> 5주차 </summary>
+ - [📌5주차 회의]()
  - [2021-10-25](sdf)
 </details>
 <details>
  <summary> 6주차 </summary>
+ - [📌6주차 회의]()
  - [2021-10-25](sdf)
 </details>
 
