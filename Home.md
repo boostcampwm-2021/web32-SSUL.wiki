@@ -1,7 +1,7 @@
 ## 📝 데일리 스크럼 기록
 <details>
  <summary> 1주차 </summary>
- - [📌1주차 회의](tt)
+ - [📌1주차 회의](https://github.com/boostcampwm-2021/web32-/wiki/Convention)
  - [2021-10-25](sdf)
 </details>
 <details>
