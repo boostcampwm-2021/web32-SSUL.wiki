@@ -1,3 +1,10 @@
+
+## 팀원 소개
+
+|J019 동규|J044 용후|J134 찬양|J153 유찬|
+|----|----|----|----|
+|<img src="https://github.com/donggggg.png" width="100">|<img src="https://github.com/who-is-hu.png" width="100">|<img src="https://github.com/ChanYangYu.png" width="100">|<img src="https://github.com/yuchanleeme.png" width="100">|
+
 ## 📝 데일리 스크럼 기록
 <details>
  <summary> 1주차 </summary>
