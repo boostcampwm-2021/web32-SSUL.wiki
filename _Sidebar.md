@@ -13,6 +13,10 @@
  <summary> 1주차 </summary>
  <ul>
   <li><a href="https://github.com/boostcampwm-2021/web32-Devsns/wiki/week1_day1">📌 1주차 회의</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web32-Devsns/wiki/week1_day2"> 2일차 스크럼</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web32-Devsns/wiki/week1_day3"> 3일차 스크럼</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web32-Devsns/wiki/week1_day4"> 4일차 스크럼</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web32-Devsns/wiki/week1_day5"> 5일차 스크럼</a></li>
  </ul> 
 </details>
 <details>
