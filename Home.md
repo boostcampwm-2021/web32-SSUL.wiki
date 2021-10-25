@@ -16,10 +16,6 @@
  - [2021-10-25](sdf)
 </details>
 <details>
-
-### 🤝 Rules
-- [Ground rule](https://github.com/boostcampwm-2021/web32-/wiki/Convention)
-- [Convention](https://github.com/boostcampwm-2021/web32-/wiki/Ground-Rule)
  <summary> 5주차 </summary>
  - [2021-10-25](sdf)
 </details>
@@ -27,3 +23,7 @@
  <summary> 6주차 </summary>
  - [2021-10-25](sdf)
 </details>
+
+### 🤝 Rules
+- [Ground rule](https://github.com/boostcampwm-2021/web32-/wiki/Convention)
+- [Convention](https://github.com/boostcampwm-2021/web32-/wiki/Ground-Rule)
