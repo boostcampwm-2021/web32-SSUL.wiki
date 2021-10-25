@@ -14,7 +14,7 @@
  <summary> 1주차 </summary>
  <ul>
 <br>
-  <li><a href="https://github.com/boostcampwm-2021/web32-SSUL/wiki/week1_day1">📌 1주차 회의</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web32-SSUL/wiki/week1_day1"> 1일차 스크럼</a></li>
 <br>
   <li><a href="https://github.com/boostcampwm-2021/web32-SSUL/wiki/week1_day2"> 2일차 스크럼</a></li>
 <br>
