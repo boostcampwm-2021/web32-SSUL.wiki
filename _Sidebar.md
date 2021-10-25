@@ -23,7 +23,6 @@
 <li><a href="https://github.com/boostcampwm-2021/web32-SSUL/wiki/week1_day4"> 4일차 스크럼</a></li>
 <br>  
 <li><a href="https://github.com/boostcampwm-2021/web32-SSUL/wiki/week1_day5"> 5일차 스크럼</a></li>
-<br> 
 </ul> 
 </details>
 <details>
