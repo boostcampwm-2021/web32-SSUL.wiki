@@ -4,8 +4,9 @@
 ### Project
 
 - [요약](https://github.com/boostcampwm-2021/web32-SSUL/wiki/summary)
-- [기획서](https://github.com/boostcampwm-2021/web32-SSUL/wiki/presentation)
+- [유즈케이스](https://github.com/boostcampwm-2021/web32-SSUL/wiki/유즈케이스)
 - [백로그](https://docs.google.com/spreadsheets/d/13m40j3O4UW8cnAGXQQES4ArYoOeRdhcYtkemZihU6RI/edit?usp=sharing)
+- [기획서](https://github.com/boostcampwm-2021/web32-SSUL/wiki/presentation)
 - [API 문서](https://github.com/boostcampwm-2021/web32-SSUL/wiki/API)
 - [ERD](https://github.com/boostcampwm-2021/web32-SSUL/wiki/ERD)
 
