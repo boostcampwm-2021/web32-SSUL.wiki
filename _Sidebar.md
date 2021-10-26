@@ -5,7 +5,7 @@
 
 - [요약](https://github.com/boostcampwm-2021/web32-SSUL/wiki/summary)
 - [기획서](https://github.com/boostcampwm-2021/web32-SSUL/wiki/presentation)
-- [백로그](https://github.com/boostcampwm-2021/web32-SSUL/wiki/backlog)
+- [백로그](https://docs.google.com/spreadsheets/d/13m40j3O4UW8cnAGXQQES4ArYoOeRdhcYtkemZihU6RI/edit?usp=sharing)
 - [API 문서](https://github.com/boostcampwm-2021/web32-SSUL/wiki/API)
 - [ERD](https://github.com/boostcampwm-2021/web32-SSUL/wiki/ERD)
 
