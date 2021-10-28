@@ -25,7 +25,7 @@
 - 컴포넌트 설계는 자유라서 좋은 예제를 찾아야함(재사용성, 단일책임, 외부에 제어를 위임)
 - Container and Presenter Pattern
 - Custom Hook
-- [리덕스](https://velog.io/@_jouz_ryul/React에서-상태-관리와-Redux) 
+- [https://velog.io/@_jouz_ryul/React에서-상태-관리와-Redux](https://velog.io/@_jouz_ryul/React에서-상태-관리와-Redux) 
 - redux 도입 고려
     1. state의 업데이트가 빈번한가?
     2. 자식에 prop 넘기는게 과도한가?
