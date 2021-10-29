@@ -9,7 +9,7 @@
 
 ### 2. 커밋 컨벤션
 ```
-# [BE/FE] Type : Message 
+# [BE/FE] Type: Message 
 # Title은 최대 50글자 정도로만 입력
 # Title을 아랫줄에 작성, Title 끝에 마침표 금지, 무엇을 했는지 명확하게 작성
     [FE] feat: message
