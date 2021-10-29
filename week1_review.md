@@ -1,7 +1,8 @@
 # 1주차 스프린트 회고록
 ## 이번주 잘한 것
 - 부캠을 대하는 우리의 자세
-<img src="https://user-images.githubusercontent.com/6914465/139419052-68e49c22-2ca0-42af-9983-676a64c6337e.png" width="320" height="320" />
+<img src="https://user-images.githubusercontent.com/6914465/139419052-68e49c22-2ca0-42af-9983-676a64c6337e.png" width="500" />
+
 - 백로그를 열심히썼다.
 - 지속가능 한 성장을 위해 야근을 안했다 => 코어타임 집중력이 매우좋았다.
 - ERD를 꼼꼼히 설계했다.
