@@ -56,6 +56,7 @@ module.exports = {
 
 
 ### 4. Issue & PR 컨벤션
+`이슈/PR 이름`
 
 #### Issue
 
@@ -110,7 +111,6 @@ module.exports = {
 ### 5. 칸반 보드(마일스톤), 이슈 등록 정리, PR 정리
     - 원격 저장소 각자 fork 한뒤 풀리퀘스트로 관리 (workflow 구체화시켜야함)
     - PR 과 issue는 1:1 대응시키기
-    - `[BE/FE] type: 이슈/PR 이름 `
     - 라벨 꼭! 달기 (라벨 분류해야함)
     - PR과 Issue 꼼꼼하게 link 하기
 
