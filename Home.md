@@ -6,6 +6,9 @@
 |----|----|----|----|
 |<img src="https://github.com/donggggg.png" width="100">|<img src="https://github.com/who-is-hu.png" width="100">|<img src="https://github.com/ChanYangYu.png" width="100">|<img src="https://github.com/yuchanleeme.png" width="100">|
 
+### 회고록
+- [1주차](https://github.com/boostcampwm-2021/web32-SSUL/wiki/week1_review)
+
 ### 📝 데일리 스크럼
 |Week|월|화|수|목|금|
 |---|---|---|---|---|---|
