@@ -142,4 +142,6 @@ module.exports = {
 > ![#E0540E](https://via.placeholder.com/15/E0540E/000000?text=+) 디자인  
 > ![#BB7423](https://via.placeholder.com/15/BB7423/000000?text=+) 테스트  
 > ![#B6F10B](https://via.placeholder.com/15/B6F10B/000000?text=+) 스타일  
+> ![#393221](https://via.placeholder.com/15/B6F10B/000000?text=+) 오류수정  
+
 
