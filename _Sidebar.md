@@ -10,7 +10,7 @@
 - [API 문서](https://github.com/boostcampwm-2021/web32-SSUL/wiki/API)
 - [ERD](https://github.com/boostcampwm-2021/web32-SSUL/wiki/ERD)
 
-### 📝 스크럼/회의/회고 기록
+### 📝 Scrum
 <details>
  <summary> 1주차 </summary>
  <ul>
