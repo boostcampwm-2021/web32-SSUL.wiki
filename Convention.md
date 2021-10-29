@@ -8,6 +8,9 @@
 * 이미지 이름은 '형태_의미_상태' 순서
 
 ### 2. 커밋 컨벤션
+
+* `git config commit.template .gitmessage.txt` 로 각자 설정!
+
 ```
 # [BE/FE] Type: Message 
 # Title은 최대 50글자 정도로만 입력
@@ -39,6 +42,7 @@
 #   remove  : 파일 제거
 
 ```
+
 
 ### 3. 린트/프리티어/타입스크립트 설정
 
