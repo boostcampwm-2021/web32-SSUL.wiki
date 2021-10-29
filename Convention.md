@@ -56,7 +56,8 @@ module.exports = {
 
 
 ### 4. Issue & PR 컨벤션
-`이슈/PR 이름`
+`${대분류} ${중분류}`
+ex ) `헤더 네비게이션바`
 
 #### Issue
 
