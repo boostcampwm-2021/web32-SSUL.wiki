@@ -1,5 +1,12 @@
 # 개인사(개발 인력 사무소) SSUL 🌼
 
+<p align="center">  
+  <img width="250" height="250" src="https://i.imgur.com/fZ4cxsz.png" />
+</p>  
+
+> '개인사'팀의 위키입니다 🙂  
+> 피드백은 언제나 환영입니다 🙃
+
 ## 🧑‍💻 팀원 소개
 
 |J019 동규|J044 용후|J134 찬양|J153 유찬|
