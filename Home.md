@@ -13,7 +13,7 @@
 |----|----|----|----|
 |<img src="https://github.com/donggggg.png" width="100">|<img src="https://github.com/who-is-hu.png" width="100">|<img src="https://github.com/ChanYangYu.png" width="100">|<img src="https://github.com/yuchanleeme.png" width="100">|
 
-### 📝 데일리 스크럼 캘린더
+### 🗓 데일리 스크럼 캘린더
 |Week|월|화|수|목|금|
 |---|---|---|---|---|---|
 |1|[10/25](https://github.com/boostcampwm-2021/web32-SSUL/wiki/week1_day1)|[10/26](https://github.com/boostcampwm-2021/web32-SSUL/wiki/week1_day2)|[10/27](https://github.com/boostcampwm-2021/web32-SSUL/wiki/week1_day3)|[10/28](https://github.com/boostcampwm-2021/web32-SSUL/wiki/week1_day4)|[10/29](https://github.com/boostcampwm-2021/web32-SSUL/wiki/week1_day5)|
@@ -22,8 +22,4 @@
 |4|[11/15](https://github.com/boostcampwm-2021/web32-SSUL/wiki/week4_day1)|[11/16](https://github.com/boostcampwm-2021/web32-SSUL/wiki/week4_day2)|[11/17](https://github.com/boostcampwm-2021/web32-SSUL/wiki/week4_day3)|[11/18](https://github.com/boostcampwm-2021/web32-SSUL/wiki/week4_day4)|[11/19](https://github.com/boostcampwm-2021/web32-SSUL/wiki/week4_day5)|
 |5|[11/22](https://github.com/boostcampwm-2021/web32-SSUL/wiki/week5_day1)|[11/23](https://github.com/boostcampwm-2021/web32-SSUL/wiki/week5_day2)|[11/24](https://github.com/boostcampwm-2021/web32-SSUL/wiki/week5_day3)|[11/25](https://github.com/boostcampwm-2021/web32-SSUL/wiki/week5_day4)|[11/26](https://github.com/boostcampwm-2021/web32-SSUL/wiki/week5_day5)|
 |6|[11/29](https://github.com/boostcampwm-2021/web32-SSUL/wiki/week6_day1)|[11/30](https://github.com/boostcampwm-2021/web32-SSUL/wiki/week6_day2)|[12/01](https://github.com/boostcampwm-2021/web32-SSUL/wiki/week6_day3)|[12/02](https://github.com/boostcampwm-2021/web32-SSUL/wiki/week6_day4)|[12/03](https://github.com/boostcampwm-2021/web32-SSUL/wiki/week6_day5)|
-
-### 🤝 Rules
-- [Ground rule](https://github.com/boostcampwm-2021/web32-SSUL/wiki/Ground-Rule)
-- [Convention](https://github.com/boostcampwm-2021/web32-SSUL/wiki/Convention)
 
