@@ -3,14 +3,22 @@
 
 ### 💻  Projects
 
-- [기획서](https://github.com/boostcampwm-2021/web32-SSUL/wiki/presentation)
-- [디자인](https://www.figma.com/file/HhISNb5VOEJcImzU7MLNzx/%EA%B0%9C%EC%9D%B8%EC%82%AC-%EB%94%94%EC%9E%90%EC%9D%B8?node-id=0%3A1)
-- [유즈케이스](https://github.com/boostcampwm-2021/web32-SSUL/wiki/usecase)
-- [백로그](https://docs.google.com/spreadsheets/d/13m40j3O4UW8cnAGXQQES4ArYoOeRdhcYtkemZihU6RI/edit?usp=sharing)
-- [API 문서](https://github.com/boostcampwm-2021/web32-SSUL/wiki/API)
-- [ERD](https://github.com/boostcampwm-2021/web32-SSUL/wiki/ERD)
+- [기획서 🗞](https://github.com/boostcampwm-2021/web32-SSUL/wiki/presentation)
+- [디자인 🎨](https://www.figma.com/file/HhISNb5VOEJcImzU7MLNzx/%EA%B0%9C%EC%9D%B8%EC%82%AC-%EB%94%94%EC%9E%90%EC%9D%B8?node-id=0%3A1)
+- [유즈케이스 💡](https://github.com/boostcampwm-2021/web32-SSUL/wiki/usecase)
+- [백로그 📝](https://docs.google.com/spreadsheets/d/13m40j3O4UW8cnAGXQQES4ArYoOeRdhcYtkemZihU6RI/edit?usp=sharing)
+- [API 문서 📜](https://github.com/boostcampwm-2021/web32-SSUL/wiki/API)
+- [ERD 🧩](https://github.com/boostcampwm-2021/web32-SSUL/wiki/ERD)
 
-### 📝 Scrum
+### 🤝 Rules
+- [그라운드 룰 ⛳️](https://github.com/boostcampwm-2021/web32-SSUL/wiki/Ground-Rule)  
+- [컨벤션 📐](https://github.com/boostcampwm-2021/web32-SSUL/wiki/Convention)
+
+### Meetings
+
+### Reviews
+
+### 📝 Scrums
 <details>
  <summary> 1주차 </summary>
  <ul>
@@ -89,9 +97,5 @@
 <details>
  <summary> 6주차 </summary>
 </details>
-
-### 🤝 Rules
-- [⛳️ Ground rule](https://github.com/boostcampwm-2021/web32-SSUL/wiki/Ground-Rule)
-- [📐 Convention](https://github.com/boostcampwm-2021/web32-SSUL/wiki/Convention)
 
 <br>
