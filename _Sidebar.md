@@ -114,4 +114,7 @@
  <summary> 6주차 </summary>
 </details>
 
+### 🛠 Tech Posts
+> 추가 예정
+
 <br>
