@@ -11,7 +11,7 @@
 - [ERD 🧩](https://github.com/boostcampwm-2021/web32-SSUL/wiki/ERD)
 
 ### 🤝 Rules
-- [그라운드 룰 ⛳️](https://github.com/boostcampwm-2021/web32-SSUL/wiki/Ground-Rule)  
+- [그라운드 룰 ⛳️](https://github.com/boostcampwm-2021/web32-SSUL/wiki/⛳%EF%B8%8F-그라운드-룰)  
 - [컨벤션 📐](https://github.com/boostcampwm-2021/web32-SSUL/wiki/Convention)
 
 ### ☀️ Meetings
