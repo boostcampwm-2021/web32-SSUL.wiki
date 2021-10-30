@@ -14,11 +14,14 @@
 - [그라운드 룰 ⛳️](https://github.com/boostcampwm-2021/web32-SSUL/wiki/Ground-Rule)  
 - [컨벤션 📐](https://github.com/boostcampwm-2021/web32-SSUL/wiki/Convention)
 
-### Meetings
+### ☀️ Meetings
+<ul>
+  <li><a href="https://github.com/boostcampwm-2021/web32-SSUL/wiki/week1_sprint_meeting"> 1주차 스프린트 회의</a></li>
+</ul>
 
-### Reviews
+### 🌵 Reviews
 
-### 📝 Scrums
+### 🌈 Scrums
 <details>
  <summary> 1주차 </summary>
  <ul>
