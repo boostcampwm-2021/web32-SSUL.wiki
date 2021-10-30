@@ -13,10 +13,7 @@
 |----|----|----|----|
 |<img src="https://github.com/donggggg.png" width="100">|<img src="https://github.com/who-is-hu.png" width="100">|<img src="https://github.com/ChanYangYu.png" width="100">|<img src="https://github.com/yuchanleeme.png" width="100">|
 
-### 회고록
-- [1주차](https://github.com/boostcampwm-2021/web32-SSUL/wiki/week1_review)
-
-### 📝 데일리 스크럼
+### 📝 데일리 스크럼 캘린더
 |Week|월|화|수|목|금|
 |---|---|---|---|---|---|
 |1|[10/25](https://github.com/boostcampwm-2021/web32-SSUL/wiki/week1_day1)|[10/26](https://github.com/boostcampwm-2021/web32-SSUL/wiki/week1_day2)|[10/27](https://github.com/boostcampwm-2021/web32-SSUL/wiki/week1_day3)|[10/28](https://github.com/boostcampwm-2021/web32-SSUL/wiki/week1_day4)|[10/29](https://github.com/boostcampwm-2021/web32-SSUL/wiki/week1_day5)|
