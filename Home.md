@@ -8,10 +8,19 @@
 > 질문과 피드백은 언제나 환영입니다 🙃
 
 ## 🧑‍💻 팀원 소개
-
 |J019 동규|J044 용후|J134 찬양|J153 유찬|
 |----|----|----|----|
 |<img src="https://github.com/donggggg.png" width="100">|<img src="https://github.com/who-is-hu.png" width="100">|<img src="https://github.com/ChanYangYu.png" width="100">|<img src="https://github.com/yuchanleeme.png" width="100">|
+
+<br>
+
+## 🎯 우리들의 개발 문화
+> **소그룹 주도 개발? SDD? 이게 뭐야?**  
+> 처음 들어보신다면 당장 **[여기서](https://github.com/boostcampwm-2021/web32-SSUL/wiki/%F0%9F%8F%93-%EA%B0%9C%EB%B0%9C-%EB%AC%B8%ED%99%94)** '개인사' 팀의 **개발 문화**를 확인해주세요❗️  
+
+<br>
+
+---
 
 ### 🗓 데일리 스크럼 캘린더
 |Week|월|화|수|목|금|
