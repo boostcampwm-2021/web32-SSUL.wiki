@@ -25,6 +25,14 @@
 </ul>
 
 ### 🌵 Reviews
+<ul>
+  <li><a href="https://github.com/boostcampwm-2021/web32-SSUL/wiki/week1_review"> 1주차 회고</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web32-SSUL/wiki/week2_review"> 2주차 회고</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web32-SSUL/wiki/week3_review"> 3주차 회고</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web32-SSUL/wiki/week4_review"> 4주차 회고</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web32-SSUL/wiki/week5_review"> 5주차 회고</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web32-SSUL/wiki/week6_review"> 6주차 회고</a></li>
+</ul>
 
 ### 🌈 Scrums
 <details>
