@@ -5,8 +5,13 @@
 * 변수, 함수 : camelCase
 * 컴포넌트 파일 : PascalCase
 * 상수 : UPPERCASE_SNAKE_CASE
-* 폴더, 파일 : kebab-case
+* 리소스(폴더, 파일) : kebab-case
 * 이미지 이름은 '형태_의미_상태' 순서
+```
+btn_register_on.png
+btn_register_off.png
+```
+
 #### Client 폴더 구조
 * 도메인 단위로 폴더 구조를 만든다.
 * components : 다른 페이지에서 한 번이라도 재사용을 한다면 components 폴더에 만든다.
