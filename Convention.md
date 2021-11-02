@@ -66,8 +66,8 @@ module.exports = {
 
 
 ### 4. Issue & PR 컨벤션
-`${대분류} ${중분류}`
-ex ) `헤더 네비게이션바`
+`[Domain]${대분류} - ${중분류}`  
+ex ) [BE]공용 API - 기술 목록 조회 API
 
 #### Issue
 
