@@ -1,11 +1,15 @@
 ## ⛳️ 컨벤션
 
-### 1. 네이밍 룰 (css : BEM, 파일네임, makeRule)
+### 1. 네이밍 룰 
+#### common
 * 변수, 함수 : camelCase
 * 컴포넌트 파일 : PascalCase
 * 상수 : UPPERCASE_SNAKE_CASE
 * 폴더, 파일 : kebab-case
 * 이미지 이름은 '형태_의미_상태' 순서
+#### Client 폴더 구조
+* components : 다른 페이지에서 한 번이라도 재사용을 한다면 components 폴더에 만든다.
+* pages : 해당 페이지에서만 사용한다면 pages 폴더에 만든다.
 
 ### 2. 커밋 컨벤션
 
