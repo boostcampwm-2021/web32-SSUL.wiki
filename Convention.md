@@ -5,6 +5,7 @@
 * 변수, 함수 : camelCase
 * 컴포넌트 파일 : PascalCase
 * 상수 : UPPERCASE_SNAKE_CASE
+(ex:MAX_CONTENT_INDEX)
 * 리소스(폴더, 파일) : kebab-case
 * 이미지 이름은 '형태_의미_상태' 순서
 ```
