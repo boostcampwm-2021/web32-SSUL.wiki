@@ -14,6 +14,7 @@
 - [그라운드 룰 ⛳️](https://github.com/boostcampwm-2021/web32-SSUL/wiki/⛳%EF%B8%8F-그라운드-룰)  
 - [개발 문화 🏓](https://github.com/boostcampwm-2021/web32-SSUL/wiki/🏓-개발-문화)  
 - [컨벤션 📐](https://github.com/boostcampwm-2021/web32-SSUL/wiki/Convention)  
+- [클라이언트 테스트 ⚖️](https://github.com/boostcampwm-2021/web32-SSUL/wiki/Client-Test)
 
 ### ☀️ Meetings
 <ul>
