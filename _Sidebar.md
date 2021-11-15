@@ -16,7 +16,7 @@
 - [컨벤션 📐](https://github.com/boostcampwm-2021/web32-SSUL/wiki/Convention)  
 - [클라이언트 테스트 ⚖️](https://github.com/boostcampwm-2021/web32-SSUL/wiki/Client-Test)
 
-### 💥 Trouble Shooting 
+### 💥 Trouble Shootings
 - [게시글 필터링 관련 이슈 🔴](https://github.com/boostcampwm-2021/web32-SSUL/wiki/Trouble1)
 
 ### ☀️ Meetings
