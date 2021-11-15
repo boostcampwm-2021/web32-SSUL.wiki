@@ -7,6 +7,7 @@
 * 상수 : UPPERCASE_SNAKE_CASE
 (ex:MAX_CONTENT_INDEX)
 * 리소스(폴더, 파일) : kebab-case
+* json 파일 : lowcase_snake_case
 * 이미지 이름은 '형태_의미_상태' 순서
 ```
 btn_register_on.png
