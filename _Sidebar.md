@@ -18,7 +18,7 @@
 
 ### 💥 Trouble Shootings
 - [게시글 필터링 관련 이슈 🔴](https://github.com/boostcampwm-2021/web32-SSUL/wiki/Trouble1)
-- [로그인이 필요한 API 테스트 세션 이슈](https://blog.naver.com/dydwlsdydgn/222573486387)
+- [로그인이 필요한 API 세션 테스트 이슈](https://blog.naver.com/dydwlsdydgn/222573486387)
 
 ### ☀️ Meetings
 <ul>
