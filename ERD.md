@@ -1,5 +1,5 @@
 ### 11월 20일 (v0.2.0)
-![SSUL v2](https://user-images.githubusercontent.com/6914465/142716552-e0e0c611-a99d-42db-998d-92677e593664.png)
+![SSUL v2 (2)](https://user-images.githubusercontent.com/6914465/142716626-94f5d9cb-4d7e-4fe4-963f-ee5b0cc76988.png)
 
 ### 11월 15일 (v0.1.1)
 
