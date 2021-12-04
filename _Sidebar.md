@@ -16,8 +16,9 @@
 - [클라이언트 테스트 ⚖️](https://github.com/boostcampwm-2021/web32-SSUL/wiki/Client-Test)
 
 ### 💥 Trouble Shootings
-- [게시글 필터링 관련 이슈 🔴](https://github.com/boostcampwm-2021/web32-SSUL/wiki/Trouble1)
+- [그룹 조회 API 성능 이슈](https://wind-knight-242.notion.site/API-DB-1d58fa8e0f704634995c5fc724c7eba7)
 - [로그인이 필요한 API 세션 테스트 이슈](https://blog.naver.com/dydwlsdydgn/222573486387)
+
 
 ### ☀️ Meetings
 <ul>
