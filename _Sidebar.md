@@ -121,7 +121,6 @@
 </details>
 
 ### 🛠 Tech Posts
-> 추가 예정
 - [클라이언트 최적화](https://wind-knight-242.notion.site/adb72942fe4149e6a3f010bb641ff205)
 - [CI/CD 구축기](https://wind-knight-242.notion.site/6e1ca018dab54aaf9a02bc7a255c6408)
 - [Hook으로 반복코드 제거](https://wind-knight-242.notion.site/HOC-a89d5c34f6ab460eae3d3372bc4eeae6)
