@@ -1,6 +1,10 @@
 
 # 💻 HTTP API 문서
 
+### v1.0.0
+swagger로 API를 이전했습니다.
+![swagger 문서 캡처](https://user-images.githubusercontent.com/54929514/144734866-2ad7f206-46aa-4db4-a004-a6d092806fb3.png)
+
 ### v0.0.1
 
 ## 그룹 목록 API
@@ -25,3 +29,4 @@
 
 ## 카테고리 API
 ~~- GET 카테고리 모든 목록 가져오기~~
+
