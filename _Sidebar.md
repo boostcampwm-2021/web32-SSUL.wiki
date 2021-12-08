@@ -25,7 +25,7 @@
 - [Hook으로 반복코드 제거](https://wind-knight-242.notion.site/HOC-a89d5c34f6ab460eae3d3372bc4eeae6)
 - [실용적인 클라이언트 테스트](https://wind-knight-242.notion.site/04523f7da4d0436d99634d3fecfa0f5c)
 - [커스텀에러로 예외처리하기](https://wind-knight-242.notion.site/334f93444e87462b9005925260184df8)
-- [네이버클라우드 오토스케일링](https://wind-knight-242.notion.site/a1c10f4d162547228316d5c675bc2340)
+- [부하테스트와 오토스케일링](https://wind-knight-242.notion.site/a1c10f4d162547228316d5c675bc2340)
 
 ### ☀️ Meetings
 <ul>
