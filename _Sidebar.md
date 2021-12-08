@@ -19,6 +19,13 @@
 - [그룹 조회 API 성능 이슈](https://wind-knight-242.notion.site/API-DB-1d58fa8e0f704634995c5fc724c7eba7)
 - [로그인이 필요한 API 세션 테스트 이슈](https://blog.naver.com/dydwlsdydgn/222573486387)
 
+### 🛠 Tech Posts
+- [클라이언트 최적화](https://wind-knight-242.notion.site/adb72942fe4149e6a3f010bb641ff205)
+- [CI/CD 구축기](https://wind-knight-242.notion.site/6e1ca018dab54aaf9a02bc7a255c6408)
+- [Hook으로 반복코드 제거](https://wind-knight-242.notion.site/HOC-a89d5c34f6ab460eae3d3372bc4eeae6)
+- [실용적인 클라이언트 테스트](https://wind-knight-242.notion.site/04523f7da4d0436d99634d3fecfa0f5c)
+- [커스텀에러로 예외처리하기](https://wind-knight-242.notion.site/334f93444e87462b9005925260184df8)
+- [네이버클라우드 오토스케일링](https://wind-knight-242.notion.site/a1c10f4d162547228316d5c675bc2340)
 
 ### ☀️ Meetings
 <ul>
@@ -119,13 +126,5 @@
 <details>
  <summary> 6주차 </summary>
 </details>
-
-### 🛠 Tech Posts
-- [클라이언트 최적화](https://wind-knight-242.notion.site/adb72942fe4149e6a3f010bb641ff205)
-- [CI/CD 구축기](https://wind-knight-242.notion.site/6e1ca018dab54aaf9a02bc7a255c6408)
-- [Hook으로 반복코드 제거](https://wind-knight-242.notion.site/HOC-a89d5c34f6ab460eae3d3372bc4eeae6)
-- [실용적인 클라이언트 테스트](https://wind-knight-242.notion.site/04523f7da4d0436d99634d3fecfa0f5c)
-- [커스텀에러로 예외처리하기](https://wind-knight-242.notion.site/334f93444e87462b9005925260184df8)
-- [네이버클라우드 오토스케일링](https://wind-knight-242.notion.site/a1c10f4d162547228316d5c675bc2340)
 
 <br>
